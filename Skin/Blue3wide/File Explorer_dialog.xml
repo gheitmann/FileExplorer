@@ -1,0 +1,46 @@
+﻿<window>
+	<id>557316</id>
+	<defaultcontrol>10</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>380</posX>
+			<posY>225</posY>
+			<width>409</width>
+			<height>202</height>
+			<texture>dialog_background.png</texture>
+		</control>
+		<control>
+			<description>dialog Heading</description>
+			<type>fadelabel</type>
+			<id>2</id>
+			<posX>450</posX>
+			<posY>255</posY>
+			<label>0</label>
+			<font>font13</font>
+			<textcolor>ffffffff</textcolor>
+		</control>
+		<control>
+			<description>dialog line 1</description>
+			<type>fadelabel</type>
+			<id>3</id>
+			<posX>430</posX>
+			<posY>290</posY>
+			<label>0</label>
+			<font>font13</font>
+			<textcolor>ffffffff</textcolor>
+		</control>
+		<control>
+			<description>dialog line 2</description>
+			<type>fadelabel</type>
+			<id>4</id>
+			<posX>430</posX>
+			<posY>320</posY>
+			<label>0</label>
+			<font>font13</font>
+			<textcolor>ffffffff</textcolor>
+		</control>
+	</controls>
+</window>

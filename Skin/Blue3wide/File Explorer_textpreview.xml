@@ -1,0 +1,29 @@
+﻿<window>
+	<id>557312</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+		<control>
+			<description>BackGround</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>background.png</texture>
+		</control>
+		<control>
+			<type>textbox</type>
+			<id>2</id>
+			<posX>1</posX>
+			<posY>1</posY>
+			<width>1260</width>
+			<height>720</height>
+			<font>font12</font>
+			<textcolor>White</textcolor>
+			<spinPosX>1180</spinPosX>
+			<spinPosY>690</spinPosY>
+		</control>
+	</controls>
+</window>

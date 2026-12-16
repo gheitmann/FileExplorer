@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>557313</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>165</posX>
+      <posY>210</posY>
+      <width>382</width>
+      <height>189</height>
+      <texture>dialog_background.png</texture>
+    </control>
+    <control>
+      <description>dialog Heading</description>
+      <type>label</type>
+      <id>2</id>
+      <posX>178</posX>
+      <posY>215</posY>
+      <label />
+      <font>font13</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>dialog line 1</description>
+      <type>label</type>
+      <id>3</id>
+      <posX>178</posX>
+      <posY>243</posY>
+      <label />
+      <font>font13</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>dialog line 2</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>178</posX>
+      <posY>262</posY>
+      <label />
+      <font>font13</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>OK button</description>
+      <type>button</type>
+      <id>10</id>
+      <posX>407</posX>
+      <posY>332</posY>
+      <textXOff>9</textXOff>
+      <textYOff>6</textYOff>
+      <width>98</width>
+      <height>35</height>
+      <textureFocus>small_button_focus.png</textureFocus>
+      <textureNoFocus>small_button_nofocus.png</textureNoFocus>
+      <label>186</label>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+    </control>
+  </controls>
+</window>

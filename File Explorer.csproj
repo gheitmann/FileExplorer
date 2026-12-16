@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <RootNamespace>FileExplorer</RootNamespace>
+    <AssemblyName>File Explorer</AssemblyName>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{39A9A612-493E-45CF-AE39-E99BAE474679}</ProjectGuid>
+    <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+    <NoStdLib>False</NoStdLib>
+    <RegisterForComInterop>False</RegisterForComInterop>
+    <GenerateSerializationAssemblies>Auto</GenerateSerializationAssemblies>
+    <BaseAddress>4194304</BaseAddress>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <FileAlignment>4096</FileAlignment>
+    <WarningLevel>4</WarningLevel>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <StartAction>Program</StartAction>
+    <StartProgram>C:\Programme\Team MediaPortal\MediaPortal\MediaPortal.exe</StartProgram>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <Optimize>False</Optimize>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>Full</DebugType>
+    <CheckForOverflowUnderflow>True</CheckForOverflowUnderflow>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <Optimize>True</Optimize>
+    <DefineConstants>TRACE</DefineConstants>
+    <DebugSymbols>false</DebugSymbols>
+    <DebugType>None</DebugType>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Common.Utils, Version=1.5.100.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Core, Version=1.5.100.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Cornerstone, Version=1.5.1.1487, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Cornerstone.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Dialogs">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Dialogs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="GUIPictures">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\GUIPictures.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MovingPictures">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\MovingPictures.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MP-TVSeries">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\MP-TVSeries.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Drawing">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Utils">
+      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Utils.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="LocalizeStrings.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Setup.Designer.cs">
+      <DependentUpon>Setup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Setup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Constants.cs" />
+    <EmbeddedResource Include="Setup.resx">
+      <DependentUpon>Setup.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="File Explorer.cs" />
+    <Compile Include="DrivesView.cs" />
+    <Compile Include="Preview\TextPreview.cs" />
+    <Compile Include="Dialogs\GUIDialogOperation.cs" />
+    <Compile Include="ExceptionViewer.cs" />
+    <Compile Include="XmlConfig.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="file_explorer.png" />
+    <EmbeddedResource Include="file_explorerDisabled.png" />
+    <Content Include="Language\strings_da.xml" />
+    <Content Include="Language\strings_de.xml" />
+    <Content Include="Language\strings_en.xml" />
+    <Content Include="Language\strings_fr.xml" />
+    <Content Include="Skin\Blue3wide\File Explorer_dialog.xml" />
+    <Content Include="Skin\Blue3wide\File Explorer_main.xml" />
+    <Content Include="Skin\Blue3wide\File Explorer_textpreview.xml" />
+    <Content Include="Skin\Blue3wide\Media\buttonNF_file explorer.png" />
+    <Content Include="Skin\Blue3wide\Media\button_file explorer.png" />
+    <Content Include="Skin\Blue3wide\Media\hover_file explorer.png" />
+    <Content Include="Skin\Blue3\File Explorer_dialog.xml" />
+    <Content Include="Skin\Blue3\File Explorer_main.xml" />
+    <Content Include="Skin\Blue3\File Explorer_textpreview.xml" />
+    <Content Include="Skin\Blue3\Media\buttonNF_file explorer.png" />
+    <Content Include="Skin\Blue3\Media\button_file explorer.png" />
+    <Content Include="Skin\Blue3\Media\hover_file explorer.png" />
+    <Content Include="Skin\Xface\common.window.file_explorer.xml" />
+    <Content Include="Skin\Xface\File Explorer_dialog.xml" />
+    <Content Include="Skin\Xface\File Explorer_main.xml" />
+    <Content Include="Skin\Xface\File Explorer_textpreview.xml" />
+    <Content Include="Skin\Xface\Media\buttonNF_file explorer.png" />
+    <Content Include="Skin\Xface\Media\button_file explorer.png" />
+    <Content Include="Skin\Xface\Media\hover_file explorer.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.Targets" />
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+</Project>
