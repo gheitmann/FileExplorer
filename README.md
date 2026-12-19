@@ -17,11 +17,12 @@ Install from MediaPortal Configuration via *Extensions -> File -> Install packag
 
 - Built against MediaPortal 1.39 with MSBuild: 0 errors; AnyCPU assembly version 1.7.0.999.
 - `CompatibleVersion("1.39.0.0")`; `.NET Framework 4.7.2`; Compression DLLs for x86 and x64 are included and selected by `PlatformTarget_x86`/`PlatformTarget_x64`.
-- MPE1 static preflight: PASS (21 files for x64 after applying platform conditions).
-- Portable x64 client smoke: PASS; plugin loaded as 1.7.0.999, localised strings loaded, process/window loaded without errors.
-- x64 Titan window test: `FileExplorer.FileExplorer` initializes and renders the dual-pane `Files` view with left/right menu buttons, `C:\` folder listings, path footers and page counters (`1/4`); no error dialog or initialization exception.
+- MPE1 preflight: 21 files per architecture. On a stock 1.39 client 3 errors per architecture remain: `File Explorer.dll` references the optional plugin assemblies MP-TVSeries 4.5.1.764, MovingPictures 1.9.7.249 and Cornerstone 1.9.0.0. With those plugins installed the preflight passes; the references are weak-named, so the version differences resolve by simple name (MP-TVSeries 4.5.1.999, MovingPictures 1.9.0.x, Cornerstone 1.9.0.0).
+- P1+P2 pass on clean x64 and x86 clients: `File Explorer.dll` 1.7.0.999 loads, localised strings are loaded, window 557311 renders on Titan (dual-pane `My Files` view, `Menu left`/`Menu right`, path footers, file sizes). Log errors: x64 0, x86 1 baseline (`FilterChecker` TsReader.ax).
+- P3 pass on x64 and x86: fixture folder with two files; the first file is selected in the left pane, deleted through `Menu left` -> `Delete` and both Yes/No confirmations (`Trashbin=no`), while the second file remains. Final screenshots show only the remaining file.
+- P4 pass on x64 and x86: installed in the full 1.39 integration clients (all P3-pass packages); all 9 selectable skin roots render Basic Home at 1952x1148 without skin render exceptions.
 - x64 uses the native x64 `Compression.dll` (411,648 bytes); the x86 variant is conditioned for 32-bit clients.
-- Not tested: exhaustive copy/move/delete/compression operations and 32-bit runtime (x86 client smoke not completed).
+- Not tested: exhaustive copy/move/rename/compress operations, drive-space labels and network share paths.
 
 ## Building
 
