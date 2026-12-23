@@ -1,0 +1,622 @@
+{
+  "name": "FileExplorer",
+  "id": "d4e5f6a7-b8c9-4d0e-9f1a-2b3c4d5e6f7a",
+  "version": [
+    1,
+    7,
+    1,
+    999
+  ],
+  "author": "gheitmann",
+  "homepage": "https://github.com/gheitmann/FileExplorer",
+  "forum_page": "https://github.com/gheitmann/FileExplorer",
+  "description": "File Explorer plugin for MediaPortal 1.39.",
+  "release_date": "2026-12-23T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/{fd72c0c4-6e7f-4a36-a7a9-95aec71d8f47}-Compression.dll",
+      "dest": "%Plugins%\\Windows\\File Explorer.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{07c6550a-ac68-4f49-a150-78efb59de22b}-Compression.dll",
+      "dest": "%Plugins%\\Windows\\Compression.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{b613f636-6596-47ad-af93-e7c9f1001eda}-File Explorer.xml",
+      "dest": "%Config%\\File Explorer.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{957f8ec4-4cf2-4958-974b-3db27b9d4d1c}-File Explorer.xml",
+      "dest": "%Skin%\\Titan\\File Explorer.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{e566f8ea-6b77-43ba-ae75-ba070c547331}-File Explorer_dialog.xml",
+      "dest": "%Skin%\\Titan\\File Explorer_dialog.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{e5dad320-2c9d-45e4-97ee-741c3a848b3d}-File Explorer_main.xml",
+      "dest": "%Skin%\\Titan\\File Explorer_main.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{f83dfbd5-c806-4e59-9946-fd78c975f6bf}-File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Titan\\File Explorer_textpreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{f32070a1-e46f-4240-b23d-5fd93afd9879}-hover_file explorer.png",
+      "dest": "%Skin%\\Titan\\hover_file explorer.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{d43bb103-229b-43e7-90d0-8a804086fedd}-File Explorer_dialog.xml",
+      "dest": "%Skin%\\Default\\File Explorer_dialog.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{d615e35e-f604-4ffc-9730-60d4445f7163}-File Explorer_main.xml",
+      "dest": "%Skin%\\Default\\File Explorer_main.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{b83f9e4a-2765-4a0f-a906-1a37148d0d6a}-File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Default\\File Explorer_textpreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{d6483223-15b7-4443-880c-10716e629f88}-File Explorer_dialog.xml",
+      "dest": "%Skin%\\DefaultWide\\File Explorer_dialog.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{c8193716-1e59-412f-8f31-714999c24ea3}-File Explorer_main.xml",
+      "dest": "%Skin%\\DefaultWide\\File Explorer_main.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{7d750b1c-c0cd-4011-9bd2-42a494192ee3}-File Explorer_textpreview.xml",
+      "dest": "%Skin%\\DefaultWide\\File Explorer_textpreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{3b74b7a4-980a-4287-aed9-674bca8b0d4b}-strings_da.xml",
+      "dest": "%Language%\\File Explorer\\strings_da.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{b1959a36-9415-4068-9aec-046954944e4c}-strings_de.xml",
+      "dest": "%Language%\\File Explorer\\strings_de.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{3e480b34-c82b-42f7-a2fc-1d2795315c27}-strings_en.xml",
+      "dest": "%Language%\\File Explorer\\strings_en.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{de1db938-0bad-4e59-b325-3e6fcb625844}-strings_fr.xml",
+      "dest": "%Language%\\File Explorer\\strings_fr.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{747f09b1-c06e-4ed0-95f0-82b6b62ffb44}-strings_it.xml",
+      "dest": "%Language%\\File Explorer\\strings_it.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{25f11d01-6dae-416f-ba85-d78d1b4c376e}-strings_nl.xml",
+      "dest": "%Language%\\File Explorer\\strings_nl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{bb5a67db-3744-4613-83fe-aaef3748ba89}-strings_pl.xml",
+      "dest": "%Language%\\File Explorer\\strings_pl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/File Explorer_dialog.xml",
+      "dest": "%Skin%\\aMPed\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/File Explorer_main.xml",
+      "dest": "%Skin%\\aMPed\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\aMPed\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/hover_file explorer.png",
+      "dest": "%Skin%\\aMPed\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Apollo\\File Explorer_dialog.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/File Explorer_main.xml",
+      "dest": "%Skin%\\Apollo\\File Explorer_main.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Apollo\\File Explorer_textpreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/hover_file explorer.png",
+      "dest": "%Skin%\\Apollo\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Ares\\File Explorer_dialog.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/File Explorer_main.xml",
+      "dest": "%Skin%\\Ares\\File Explorer_main.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Ares\\File Explorer_textpreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/hover_file explorer.png",
+      "dest": "%Skin%\\Ares\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Athena\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/File Explorer_main.xml",
+      "dest": "%Skin%\\Athena\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Athena\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/hover_file explorer.png",
+      "dest": "%Skin%\\Athena\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Avallanche\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/File Explorer_main.xml",
+      "dest": "%Skin%\\Avallanche\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Avallanche\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/hover_file explorer.png",
+      "dest": "%Skin%\\Avallanche\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Avalon\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/File Explorer_main.xml",
+      "dest": "%Skin%\\Avalon\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Avalon\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/hover_file explorer.png",
+      "dest": "%Skin%\\Avalon\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Backdrop\\File Explorer_dialog.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/File Explorer_main.xml",
+      "dest": "%Skin%\\Backdrop\\File Explorer_main.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Backdrop\\File Explorer_textpreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/hover_file explorer.png",
+      "dest": "%Skin%\\Backdrop\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Black & White 1080\\File Explorer_dialog.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/File Explorer_main.xml",
+      "dest": "%Skin%\\Black & White 1080\\File Explorer_main.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Black & White 1080\\File Explorer_textpreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/hover_file explorer.png",
+      "dest": "%Skin%\\Black & White 1080\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Black Glass\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/File Explorer_main.xml",
+      "dest": "%Skin%\\Black Glass\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Black Glass\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/hover_file explorer.png",
+      "dest": "%Skin%\\Black Glass\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/File Explorer_dialog.xml",
+      "dest": "%Skin%\\CLR\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/File Explorer_main.xml",
+      "dest": "%Skin%\\CLR\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\CLR\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/hover_file explorer.png",
+      "dest": "%Skin%\\CLR\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/File Explorer_dialog.xml",
+      "dest": "%Skin%\\DefaultWideHD\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/File Explorer_main.xml",
+      "dest": "%Skin%\\DefaultWideHD\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\DefaultWideHD\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/hover_file explorer.png",
+      "dest": "%Skin%\\DefaultWideHD\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\File Explorer_dialog.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/File Explorer_main.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\File Explorer_main.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\File Explorer_textpreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/hover_file explorer.png",
+      "dest": "%Skin%\\Fidelity 1.4\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Frames\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/File Explorer_main.xml",
+      "dest": "%Skin%\\Frames\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Frames\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/hover_file explorer.png",
+      "dest": "%Skin%\\Frames\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/File Explorer_dialog.xml",
+      "dest": "%Skin%\\LCARS\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/File Explorer_main.xml",
+      "dest": "%Skin%\\LCARS\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\LCARS\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/hover_file explorer.png",
+      "dest": "%Skin%\\LCARS\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Maya\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/File Explorer_main.xml",
+      "dest": "%Skin%\\Maya\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Maya\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/hover_file explorer.png",
+      "dest": "%Skin%\\Maya\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/File Explorer_dialog.xml",
+      "dest": "%Skin%\\MayaHD\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/File Explorer_main.xml",
+      "dest": "%Skin%\\MayaHD\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\MayaHD\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/hover_file explorer.png",
+      "dest": "%Skin%\\MayaHD\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/File Explorer_dialog.xml",
+      "dest": "%Skin%\\mustayaluca\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/File Explorer_main.xml",
+      "dest": "%Skin%\\mustayaluca\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\mustayaluca\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/hover_file explorer.png",
+      "dest": "%Skin%\\mustayaluca\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/File Explorer_dialog.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/File Explorer_main.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/hover_file explorer.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/File Explorer_dialog.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/File Explorer_main.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/hover_file explorer.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Reflex\\File Explorer_dialog.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/File Explorer_main.xml",
+      "dest": "%Skin%\\Reflex\\File Explorer_main.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Reflex\\File Explorer_textpreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/hover_file explorer.png",
+      "dest": "%Skin%\\Reflex\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/File Explorer_dialog.xml",
+      "dest": "%Skin%\\StreamedMP\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/File Explorer_main.xml",
+      "dest": "%Skin%\\StreamedMP\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\StreamedMP\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/hover_file explorer.png",
+      "dest": "%Skin%\\StreamedMP\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/File Explorer_dialog.xml",
+      "dest": "%Skin%\\TITANIUS\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/File Explorer_main.xml",
+      "dest": "%Skin%\\TITANIUS\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\TITANIUS\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/hover_file explorer.png",
+      "dest": "%Skin%\\TITANIUS\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Xface\\File Explorer_dialog.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/File Explorer_main.xml",
+      "dest": "%Skin%\\Xface\\File Explorer_main.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Xface\\File Explorer_textpreview.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/hover_file explorer.png",
+      "dest": "%Skin%\\Xface\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/File Explorer_dialog.xml",
+      "dest": "%Skin%\\XFactor\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/File Explorer_main.xml",
+      "dest": "%Skin%\\XFactor\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\XFactor\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/hover_file explorer.png",
+      "dest": "%Skin%\\XFactor\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/File Explorer_dialog.xml",
+      "dest": "%Skin%\\Xtreme\\File Explorer_dialog.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/File Explorer_main.xml",
+      "dest": "%Skin%\\Xtreme\\File Explorer_main.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/File Explorer_textpreview.xml",
+      "dest": "%Skin%\\Xtreme\\File Explorer_textpreview.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/hover_file explorer.png",
+      "dest": "%Skin%\\Xtreme\\hover_file explorer.png",
+      "update": "NeverOverwrite"
+    }
+  ]
+}

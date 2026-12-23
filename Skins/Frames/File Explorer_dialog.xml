@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>557316</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>black.png</texture>
+      <colordiffuse>70ffffff</colordiffuse>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>280</posX>
+      <posY>243</posY>
+      <width>687</width>
+      <height>280</height>
+      <texture>menu.png</texture>
+    </control>
+    <control>
+      <description>dialog Heading</description>
+      <type>label</type>
+      <id>2</id>
+      <posX>280</posX>
+      <posY>277</posY>
+      <width>687</width>
+      <label>-</label>
+      <font>Menutitle</font>
+      <textcolor>fff5deb3</textcolor>
+      <align>center</align>
+    </control>
+    <control>
+      <description>dialog line 1</description>
+      <type>label</type>
+      <id>3</id>
+      <posX>326</posX>
+      <posY>314</posY>
+      <label>-</label>
+      <width>608</width>
+      <font>font13</font>
+      <textcolor>white</textcolor>
+    </control>
+    <control>
+      <description>dialog line 2</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>326</posX>
+      <posY>344</posY>
+      <label>-</label>
+      <width>608</width>
+      <font>font13</font>
+      <textcolor>white</textcolor>
+    </control>
+  </controls>
+</window>
