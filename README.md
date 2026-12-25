@@ -1,15 +1,16 @@
 # File Explorer
 
-Dual-pane file manager plugin for MediaPortal 1.39 with Titan skin support.
+Dual-pane file manager plugin for MediaPortal 1.39.
 
 ## Package
 
-`dist/FileExplorer-1.7.0.999.mpe1` (1,299,194 bytes; 21 files for the active platform) installs:
+`dist/FileExplorer-1.7.2.0.mpe1` installs:
 
 - `File Explorer.dll` and `Compression.dll` (x64 or x86 selected by platform condition) to `Plugins\Windows`
 - `File Explorer.xml` to the MediaPortal config folder (`%Config%`)
-- Titan skin XML/media to `Skin\Titan`
-- Default/DefaultWide skin files and language strings to `Skin\...` and `Language\File Explorer`
+- language strings to `Language\File Explorer`
+
+Window layouts are maintained by the MediaPortal 1.39 skin projects; the package ships no skin files.
 
 Install from MediaPortal Configuration via *Extensions -> File -> Install package*.
 
