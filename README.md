@@ -32,15 +32,3 @@ Open `File Explorer.sln` with .NET Framework 4.7.2 and MediaPortal 1.39 referenc
 ## Licence
 
 GPL-2.0; see `COPYING.txt`. Origin: MediaPortal plugins SVN `mp-plugins/trunk/plugins/File Explorer`.
-
-<!-- final-verification-screenshots -->
-## Screenshots
-
-Curated screenshots from the MediaPortal 1.39 end-to-end verification (FileExplorer, x64, seeded test data):
-
-| Skin | View | Screenshot |
-| --- | --- | --- |
-| Apollo | Main window | ![FileExplorer – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
-| Apollo | Interaction state | ![FileExplorer – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
-| Ares | Main window | ![FileExplorer – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
-| Ares | Interaction state | ![FileExplorer – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
