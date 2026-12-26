@@ -32,3 +32,13 @@ Open `File Explorer.sln` with .NET Framework 4.7.2 and MediaPortal 1.39 referenc
 ## Licence
 
 GPL-2.0; see `COPYING.txt`. Origin: MediaPortal plugins SVN `mp-plugins/trunk/plugins/File Explorer`.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification (FileExplorer, x64, 1920x1080):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Titan | Main window | ![FileExplorer - Titan - Main window](docs/screenshots/x64-Titan-main-01.png) |
+| Titan | Interaction state | ![FileExplorer - Titan - Interaction state](docs/screenshots/x64-Titan-interact-02.png) |
