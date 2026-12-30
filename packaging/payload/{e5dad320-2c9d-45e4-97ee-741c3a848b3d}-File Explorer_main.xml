@@ -17,7 +17,7 @@
 <control>
 	<description>BG</description>
 	<type>image</type>
-	<id>1</id>
+	<id>0</id>
 	<width>1920</width>
 	<height>1080</height>
 	<texture>hover_file explorer.png</texture>
@@ -61,7 +61,7 @@
       	<type>label</type>
       	<textcolor>ffffffff</textcolor>
       	<textalign>center</textalign>
-      	<id>37483</id>
+      	<id>0</id>
       	<posX>1185</posX>
       	<posY>995</posY>
       	<width>680</width>
@@ -80,7 +80,7 @@
 	<posY>34</posY>
 	<width>61</width>
 	<height>60</height>
-	<texture>icon_pictures.png</texture>
+	
 	<animation effect="fade" time="250">WindowOpen</animation>
 	<animation effect="fade" time="250">WindowClose</animation>
 </control>
@@ -88,7 +88,7 @@
 <control>
 	<description>Viewport left</description>
 	<type>image</type>
-	<id>1</id>
+	<id>0</id>
 	<posX>13</posX>
 	<posY>192</posY>
 	<width>790</width>
@@ -101,7 +101,7 @@
 <control>
 	<description>Viewport right</description>
 	<type>image</type>
-	<id>1</id>
+	<id>0</id>
 	<posX>1119</posX>
 	<posY>192</posY>
 	<width>790</width>
@@ -257,7 +257,7 @@
 	<posY>938</posY>
 	<width>18</width>
 	<height>28</height>	
-	<texture>details_arrow_right.png</texture>
+	
 	<animation effect="fade" time="400">Visible</animation>
 	<animation effect="fade" time="0">WindowClose</animation>
 </control>
@@ -270,7 +270,7 @@
 	<posY>938</posY>
 	<width>18</width>
 	<height>28</height>	
-	<texture>details_arrow_left.png</texture>
+	
 	<animation effect="fade" time="400">Visible</animation>
 	<animation effect="fade" time="0">WindowClose</animation>
 </control>
