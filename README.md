@@ -1,5 +1,13 @@
 # File Explorer
 
+## Original project
+
+- Original repository: https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/File%20Explorer/
+- Original author(s): Andreas Groß
+- Licence: GNU General Public License v2.0 (see COPYING.txt).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Dual-pane file manager plugin for MediaPortal 1.39.
 
 ## Package
